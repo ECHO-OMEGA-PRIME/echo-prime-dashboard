@@ -1,0 +1,35 @@
+name = "echo-prime-dashboard"
+main = "src/worker.js"
+compatibility_date = "2024-12-01"
+
+[[r2_buckets]]
+binding = "R2_ARCHIVE"
+bucket_name = "echo-omega-prime-archive"
+
+[[r2_buckets]]
+binding = "R2_KNOWLEDGE"
+bucket_name = "echo-prime-knowledge"
+
+[[r2_buckets]]
+binding = "R2_CRYSTALS"
+bucket_name = "echo-prime-memory"  # consolidated: crystals merged into memory
+
+[[r2_buckets]]
+binding = "R2_MEDIA"
+bucket_name = "echo-prime-media"
+
+[[r2_buckets]]
+binding = "R2_BACKUPS"
+bucket_name = "echo-prime-vault"  # consolidated: backups merged into vault
+
+[[r2_buckets]]
+binding = "R2_STORAGE"
+bucket_name = "echo-prime-storage"
+
+[[r2_buckets]]
+binding = "R2_VAULT"
+bucket_name = "echo-prime-vault"
+
+[[r2_buckets]]
+binding = "R2_MASTER_VAULT"
+bucket_name = "echo-prime-vault"  # consolidated: master-vault merged into vault
