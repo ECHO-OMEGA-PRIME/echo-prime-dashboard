@@ -33,3 +33,7 @@ bucket_name = "echo-prime-vault"
 [[r2_buckets]]
 binding = "R2_MASTER_VAULT"
 bucket_name = "echo-prime-vault"  # consolidated: master-vault merged into vault
+
+[[analytics_engine_datasets]]
+binding = "ANALYTICS"
+dataset = "echo_metrics"
